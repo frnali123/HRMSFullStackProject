@@ -1,0 +1,232 @@
+
+
+
+
+
+<section class="dashboard-container">
+
+  @if (isLoading) {
+    <p>Loading employee data...</p>
+  } @else if (errorMessage) {
+    <p class="error-text">{{ errorMessage }}</p>
+  } @else if (employeeData) {
+
+    <div class="header-card">
+      <h2>{{ employeeData.personalDetails.fullName }}</h2>
+       <p>Welcome to your personal dashboard</p>
+      <p>{{ employeeData.personalDetails.jobRole }} - {{ employeeData.personalDetails.department }}</p>
+      <p>Email: {{ employeeData.personalDetails.email }}</p>
+      <p>Phone: {{ employeeData.personalDetails.phoneNumber }}</p>
+    </div>
+
+    <div class="dashboard-sections">
+
+      <!-- Attendance -->
+      <div class="card">
+        <h3>Attendance Summary</h3>
+        <p>Present Days: {{ employeeData.attendanceSummary.presentDays }}</p>
+        <p>Absent Days: {{ employeeData.attendanceSummary.absentDays }}</p>
+        <p>Total Working Days: {{ employeeData.attendanceSummary.totalWorkingDays }}</p>
+      </div>
+
+      <!-- Salary -->
+      <div class="card">
+        <h3>Salary Summary</h3>
+        <p>Basic Salary: {{ employeeData.salarySummary.basicSalary }}</p>
+        <p>Allowances: {{ employeeData.salarySummary.allowances }}</p>
+        <p>Deductions: {{ employeeData.salarySummary.deductions }}</p>
+        <p><strong>Net Salary: {{ employeeData.salarySummary.netSalary }}</strong></p>
+      </div>
+
+      <!-- Leave -->
+      <div class="card">
+        <h3>Leave Balance</h3>
+        <p>Available: {{ employeeData.leaveBalance.currentMonthAvailable }}</p>
+        <p>Carried Forward: {{ employeeData.leaveBalance.carriedForward }}</p>
+        <p>Leaves Taken: {{ employeeData.leaveBalance.leavesTakenThisMonth }}</p>
+        <p>Balance Left: {{ employeeData.leaveBalance.balanceLeft }}</p>
+      </div>
+    </div>
+
+    <!-- Attendance Table -->
+    <div class="table-section">
+      <h3>Last 7 Days Attendance</h3>
+      <table class="attendance-table">
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Punch In</th>
+            <th>Punch Out</th>
+            <th>Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (day of employeeData.last7DaysAttendance; track $index) {
+            <tr>
+              <td>{{ day.day }}</td>
+              <td>{{ day.punchIn }}</td>
+              <td>{{ day.punchOut }}</td>
+              <td>{{ day.hours }}</td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="4">No attendance records found.</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Documents -->
+    <div class="card">
+      <h3>Documents</h3>
+      @for (doc of employeeData.employeeDocuments; track $index) {
+        <ul>
+          <li>Tenth Pass Certificate: {{ doc.tenthPassCertificate }}</li>
+          <li>Twelfth Pass Certificate: {{ doc.twelfthPassCertificate }}</li>
+          <li>Graduation Certificate: {{ doc.graduationCertificate }}</li>
+        </ul>
+      }
+    </div>
+  }
+</section>
+<!-- employee-dashboard.component.html -->
+
+<!-- <div class="greeting-box">
+  <h3>Good Morning, {{ dashboardData?.personalDetails?.fullName }}!</h3>
+  <p>{{ currentTime | date:'hh:mm a' }} | {{ currentTime | date:'fullDate' }}</p>
+</div>
+
+<div class="profile-card">
+  <h2>{{ dashboardData?.personalDetails?.fullName }}</h2>
+  <p>{{ dashboardData?.personalDetails?.jobRole }}</p>
+  <p>{{ dashboardData?.personalDetails?.department }}</p>
+  <p>{{ dashboardData?.personalDetails?.email }}</p>
+  <p>{{ dashboardData?.personalDetails?.phoneNumber }}</p>
+  <p>Joined: {{ dashboardData?.personalDetails?.joiningDate | date }}</p>
+</div>
+
+<div class="attendance-section">
+  <h3>My Attendance</h3>
+  <p>Status: {{ dashboardData?.attendanceSummary?.status || 'Not Punched In' }}</p>
+  <p>Total Working Hours: {{ dashboardData?.attendanceSummary?.totalHours || 0 }}</p>
+  <div *ngFor="let day of dashboardData?.last7DaysAttendance">
+    <p>{{ day.day }} - {{ day.punchIn }} to {{ day.punchOut }}</p>
+  </div>
+</div> -->
+
+
+
+ <!-- <div class="dashboard-container">
+
+  @if (isLoading) {
+    <div class="loading-state">
+      <p>Loading Dashboard...</p>
+    </div>
+  }
+
+  @if (errorMessage) {
+    <div class="error-state">
+      <span class="material-icons-outlined">error</span>
+      <p>{{ errorMessage }}</p>
+    </div>
+  }
+
+  @if (!isLoading && employeelist) {
+    <div class="dashboard-content">
+
+      <div class="header-card">
+        <div class="header-text">
+          <h2>{{ employeelist }}</h2>
+          <p>Welcome to your personal dashboard</p>
+        </div>
+        <div class="header-time">
+          <p class="time">{{ currentDate | date: 'hh:mm a' }}</p>
+          <p class="date">{{ currentDate | date: 'EEEE, MMMM d, y' }}</p>
+        </div>
+      </div>
+
+      <div class="profile-card card">
+        <div class="profile-summary">
+          <span class="material-icons-outlined profile-icon">account_circle</span>
+          <div class="profile-name">
+            <h4>{{ dashboardData.profile.employeeId }} {{ dashboardData.profile.fullName }}</h4>
+            <span class="status-badge">{{ dashboardData.profile.status }}</span>
+          </div>
+        </div>
+        <div class="profile-details">
+          <div class="detail-item"><span class="material-icons-outlined">work_outline</span> {{ dashboardData.profile.designation }}</div>
+          <div class="detail-item"><span class="material-icons-outlined">business</span> {{ dashboardData.profile.department }}</div>
+          <div class="detail-item"><span class="material-icons-outlined">email</span> {{ dashboardData.profile.email }}</div>
+          <div class="detail-item"><span class="material-icons-outlined">call</span> {{ dashboardData.profile.phoneNumber }}</div>
+          <div class="detail-item"><span class="material-icons-outlined">calendar_today</span> Joined : {{ dashboardData.profile.joiningDate | date: 'MMMM d, y' }}</div>
+          <div class="detail-item"><span class="material-icons-outlined">person</span> {{ dashboardData.profile.fatherName }}</div>
+        </div>
+        <hr>
+        <div class="contact-details">
+          <p class="contact-title">Emergency Contact:</p>
+          <div class="detail-item"><span class="material-icons-outlined">call</span> {{ dashboardData.profile.emergencyContact }}</div>
+          <p class="contact-title">Current Address:</p>
+          <div class="detail-item"><span class="material-icons-outlined">location_on</span> {{ dashboardData.profile.currentAddress }}</div>
+          <p class="contact-title">Permanent Address:</p>
+          <div class="detail-item"><span class="material-icons-outlined">home</span> {{ dashboardData.profile.permanentAddress }}</div>
+        </div>
+      </div>
+
+      <div class="attendance-card card">
+        <h4 class="card-title">My Attendance</h4>
+        <div class="today-status">
+          <div class="status-item">
+            <p class="label">Today's Status</p>
+            <p class="value status-tag">{{ dashboardData.attendance.todaysStatus }}</p>
+          </div>
+          <div class="status-item">
+            <p class="label">Total Working Hours Today</p>
+            <p class="value hours">{{ dashboardData.attendance.totalHoursToday }}</p>
+          </div>
+        </div>
+        <div class="punch-status">
+          <p>Punch In <span>------</span></p>
+          <p>Punch Out <span>------</span></p>
+        </div>
+
+        @if (dashboardData.attendance.todaysStatus === 'PUNCHED IN') {
+          <div class="punched-in-banner">
+            You are currently PUNCHED IN
+          </div>
+        }
+
+        <div class="biometric-status">
+          <span class="material-icons-outlined">fingerprint</span>
+          Biometric Connected
+          <span class="sync-time">Last sync: 03:30 PM</span>
+        </div>
+        <h5 class="sub-title">Last 7 Days</h5>
+        <table class="attendance-table">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Punch in</th>
+              <th>Punch out</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (day of dashboardData.attendance.lastSevenDays; track day.day) {
+              <tr>
+                <td>{{ day.day }}</td>
+                <td>{{ day.punchIn }}</td>
+                <td>{{ day.punchOut }}</td>
+              </tr>
+            } @empty {
+              <tr>
+                <td colspan="3">No attendance data available for the last 7 days.</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  }
+
+
+</div>  -->

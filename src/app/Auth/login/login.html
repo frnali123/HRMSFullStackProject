@@ -1,0 +1,68 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="header">
+      <img src="assets/nova-nectar-logo.png" alt="NovaNectar Logo" class="logo">
+      <h2>Welcome to NovaNectar HR Portal</h2>
+      <p>Please select your role to continue</p>
+    </div>
+
+    <div class="role-selector">
+      <button [class.active]="selectedRole === 'Employee'" (click)="selectRole('Employee')" class="role-button">
+        <i class="fas fa-user-tie"></i>
+        <span>Employee</span>
+      </button>
+      <button [class.active]="selectedRole === 'HR'" (click)="selectRole('HR')" class="role-button">
+        <i class="fas fa-users-cog"></i>
+        <span>HR</span>
+      </button>
+      <button [class.active]="selectedRole === 'Admin'" (click)="selectRole('Admin')" class="role-button">
+        <i class="fas fa-user-shield"></i>
+        <span>Admin</span>
+      </button>
+    </div>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+      <h3 class="login-as-heading">Login as {{ selectedRole }}</h3>
+      <p class="instruction">
+        Enter your credentials to access your {{ selectedRole === 'Admin' ? 'administration' : selectedRole === 'HR' ? 'human resources' : 'employee' }} dashboard
+      </p>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" formControlName="username" placeholder="rr889985@gmail.com"
+               [class.is-invalid]="loginForm.get('username')?.invalid && loginForm.get('username')?.touched">
+        <div *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched" class="invalid-feedback">
+          Please enter a valid email.
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" formControlName="password" placeholder="********"
+               [class.is-invalid]="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+        <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched" class="invalid-feedback">
+          Password is required.
+        </div>
+        <a href="#" class="forgot-password">Forgot password?</a>
+      </div>
+
+      <p class="demo-purpose">For demo purposes, use password: "password"</p>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="rememberMe" formControlName="rememberMe">
+        <label for="rememberMe">Remember me</label>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="loginWithOTP" formControlName="loginWithOTP">
+        <label for="loginWithOTP">Login with OTP instead</label>
+      </div>
+
+      <button type="submit" class="login-button" [disabled]="loginForm.invalid">Login as {{ selectedRole }}</button>
+    </form>
+
+    <div *ngIf="errorMessage" class="error-message">
+      {{ errorMessage }}
+    </div>
+  </div>
+</div>

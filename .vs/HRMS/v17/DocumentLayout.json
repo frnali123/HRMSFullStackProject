@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\repository\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\repository\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\repository\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\repository\\itokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\services\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\services\\leaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|c:\\users\\user\\desktop\\project\\hrms\\hrms\\repository\\sqlleaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC293B-C31D-49BB-B37D-DEABF56B712E}|HRMS\\HRMS.csproj|solutionrelative:hrms\\repository\\sqlleaverepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Repository\\ITokenRepository.cs",
+              "RelativeDocumentMoniker": "HRMS\\Repository\\ITokenRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Repository\\ITokenRepository.cs",
+              "RelativeToolTip": "HRMS\\Repository\\ITokenRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:46:21.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Repository\\TokenRepository.cs",
+              "RelativeDocumentMoniker": "HRMS\\Repository\\TokenRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Repository\\TokenRepository.cs",
+              "RelativeToolTip": "HRMS\\Repository\\TokenRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:46:16.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "HRMS\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Services\\AuthService.cs",
+              "RelativeToolTip": "HRMS\\Services\\AuthService.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAYwEUAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:45:08.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "HRMS\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "HRMS\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAA5wA8AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T15:44:49.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Program.cs",
+              "RelativeDocumentMoniker": "HRMS\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Program.cs",
+              "RelativeToolTip": "HRMS\\Program.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAAAEQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:46:39.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LeaveService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Services\\LeaveService.cs",
+              "RelativeDocumentMoniker": "HRMS\\Services\\LeaveService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Services\\LeaveService.cs",
+              "RelativeToolTip": "HRMS\\Services\\LeaveService.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAA1wAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:40:06.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SqlLeaveRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Repository\\SqlLeaveRepository.cs",
+              "RelativeDocumentMoniker": "HRMS\\Repository\\SqlLeaveRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Repository\\SqlLeaveRepository.cs",
+              "RelativeToolTip": "HRMS\\Repository\\SqlLeaveRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T17:22:43.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Services\\AttendanceService.cs",
+              "RelativeDocumentMoniker": "HRMS\\Services\\AttendanceService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PROJECT\\HRMS\\HRMS\\Services\\AttendanceService.cs",
+              "RelativeToolTip": "HRMS\\Services\\AttendanceService.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAgwEgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T17:16:45.219Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
